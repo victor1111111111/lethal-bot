@@ -1,0 +1,13 @@
+{
+  "name": "lethal-bot",
+  "version": "1.0.0",
+  "description": "Bot que encaminha posts de fóruns do servidor 1 para canais de texto do servidor 2",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
